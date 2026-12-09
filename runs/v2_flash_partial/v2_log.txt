@@ -1,0 +1,12 @@
+--- eda_registrations: > Перевірка чисел: підтверджено 24 з 25. Не знайдено в даних: «15,2» – перевірте вручну.
+--- eda_sessions: > Перевірка чисел: підтверджено 21 з 21.
+--- hypotheses: > Перевірка чисел: підтверджено 44 з 44.
+--- ask_top10: Please retry in 11h43m54.186237666s.
+--- ask_conversion: Please retry in 11h35m29.565998832s.
+--- ask_power: Please retry in 10h58m54.126458263s.
+--- ask_weather: ПОМИЛКА: ReadTimeout: The read operation timed out
+--- ask_channels: Please retry in 8h9m23.351201316s.
+--- explain_dau: Please retry in 6h54m12.18546578s.
+--- explain_revenue: Please retry in 5h49m48.086313765s.
+--- summary: Please retry in 4h30m22.638040585s.
+Викликів: 5  вхід: 15 779 токенів  вихід: 18 440 токенів (безкоштовний тариф Gemini)

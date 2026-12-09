@@ -1,0 +1,1 @@
+ПОМИЛКА: LLMError: API повернуло помилку 504: Deadline expired before operation could complete.
